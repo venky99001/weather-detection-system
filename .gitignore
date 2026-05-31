@@ -1,0 +1,6 @@
+sample_images/
+weather_model.h5
+weather_prediction_model.pkl
+*.zip
+*.h5
+*.pkl
