@@ -11,6 +11,7 @@ import plotly.express as px
 st.set_page_config(
     page_title="INSAT Weather Monitoring System",
     layout="wide"
+    
 )
 if "cloud_history" not in st.session_state:
     st.session_state.cloud_history = []
