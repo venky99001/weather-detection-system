@@ -63,7 +63,6 @@ st.subheader("City Weather Forecast")
 city = st.text_input(
     "Enter City Name"
 )
-API_KEY = "e6cf89e883aa36fc13190f4416054dc4"
 
 if city:
 
